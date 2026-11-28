@@ -1,5 +1,5 @@
 ---
-title: 'Give Claude or Cursor the web: MeshArc MCP in 60 seconds'
+title: MeshArc MCP for Claude, Cursor, Windsurf, VS Code and Codex
 link: https://mesharc.dev/blog/web-scraping-mcp-claude-cursor
 published: '2026-11-13'
 provider: mesharc-dev
